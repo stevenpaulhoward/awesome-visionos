@@ -173,6 +173,7 @@ Awesome Apple visionOS related content
 
 ### Newsletter
 - [XR World Weekly by XReality.Zone](https://xreality.zone/en/tags/newsletter/)
+- [visionOS.fan](https://visionos.fan/)
 
 <a name="people-to-follow"></a>
 ## People To Follow
